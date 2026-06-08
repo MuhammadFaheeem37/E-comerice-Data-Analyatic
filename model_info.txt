@@ -1,0 +1,9 @@
+Model: Random Forest Regressor
+R² Score: 0.9799
+RMSE: 0.2011
+MSE: 0.0404
+
+Feature Importance:
+TotalPrice: 0.5551
+UnitPrice: 0.2472
+ItemsInCart: 0.1977
